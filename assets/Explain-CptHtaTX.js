@@ -1,4 +1,4 @@
-import{B as e,C as t,D as n,L as r,M as i,N as a,O as o,P as s,S as c,T as l,b as u,c as d,g as f,h as p,j as m,n as h,p as g,s as _,t as v,u as y,v as b,w as x,x as S,y as C}from"./index-BCkK8q0w.js";import{i as w,l as T,o as E,r as D,t as O}from"./beads-CVsfQYup.js";var k=e(r(),1),A={mid:[.2,.33,.47],edge:[.055,.105,.17]},j=`precision highp float;
+import{B as e,C as t,D as n,L as r,M as i,N as a,O as o,P as s,S as c,T as l,b as u,c as d,g as f,h as p,j as m,n as h,p as g,s as _,t as v,u as y,v as b,w as x,x as S,y as C}from"./index-BYNQFLdu.js";import{i as w,l as T,o as E,r as D,t as O}from"./beads-CVsfQYup.js";var k=e(r(),1),A={mid:[.2,.33,.47],edge:[.055,.105,.17]},j=`precision highp float;
 uniform mat4 uSh; uniform sampler2D uMap; uniform vec3 uL; uniform float uSoft;
 uniform vec3 uMid; uniform vec3 uEdge; uniform vec2 uRes;
 vec3 lin(vec3 c){return pow(c,vec3(2.2));}
